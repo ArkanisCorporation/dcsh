@@ -1,3 +1,10 @@
+## [0.3.7](https://github.com/ArkanisCorporation/dcsh/compare/v0.3.6...v0.3.7) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @inquirer/prompts to v8.8.2 ([#64](https://github.com/ArkanisCorporation/dcsh/issues/64)) ([4d42c65](https://github.com/ArkanisCorporation/dcsh/commit/4d42c652126e57bbf99c1f79de8681a7237f04b0))
+
 ## [0.3.6](https://github.com/ArkanisCorporation/dcsh/compare/v0.3.5...v0.3.6) (2026-12-05)
 
 
